@@ -97,10 +97,6 @@ This project demonstrates:
 - Add sound effects and simple animations.
 - Introduce a championship mode where the first turtle to win a set number of races is crowned the champion.
 
-## 📜 Licence
-
-This project is open source and available under the MIT License.
-
 ---
 
 Built with ❤️ using Python and the Turtle graphics library.
